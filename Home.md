@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+Hello!
+
+Contact me at for issues at: [phyohtetarkar@gmail.com](phyohtetarkar@gmail.com)
